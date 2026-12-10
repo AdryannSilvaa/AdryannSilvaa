@@ -23,6 +23,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -39,6 +40,8 @@ Todos têm testes automatizados e CI no GitHub Actions.
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [🏎️ aurum-imports](https://github.com/AdryannSilvaa/aurum-imports) ([site](https://adryannsilvaa.github.io/aurum-imports/)) | Concessionária de carros de luxo: estoque com filtros, galeria, simulador de financiamento e WhatsApp | React · Vite · CSS |
+| [🏔️ serra-aurora-hotel](https://github.com/AdryannSilvaa/serra-aurora-hotel) ([site](https://adryannsilvaa.github.io/serra-aurora-hotel/)) | Hotel boutique: suítes com filtros e simulador de reserva com regras de fim de semana | React · Vite · CSS |
 | [📅 agenda-servicos-fullstack](https://github.com/AdryannSilvaa/agenda-servicos-fullstack) | Agendamento online com horários livres, cancelamento pelo cliente e painel com login | ASP.NET Core 8 · EF Core · SQLite · JWT · JS |
 | [📦 estoque-api](https://github.com/AdryannSilvaa/estoque-api) | API REST de estoque: entradas, saídas, kardex, custo médio e relatório de reposição | ASP.NET Core 8 · EF Core · PostgreSQL · Docker |
 | [🗂️ kanban-web](https://github.com/AdryannSilvaa/kanban-web) ([demo](https://adryannsilvaa.github.io/kanban-web/)) | Quadro Kanban com arrastar e soltar, filtros e persistência local | HTML · CSS · JavaScript |

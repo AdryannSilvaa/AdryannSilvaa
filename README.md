@@ -42,6 +42,7 @@ Todos têm testes automatizados e CI no GitHub Actions.
 |---|---|---|
 | [🏎️ aurum-imports](https://github.com/AdryannSilvaa/aurum-imports) ([site](https://adryannsilvaa.github.io/aurum-imports/)) | Concessionária de carros de luxo: estoque com filtros, galeria, simulador de financiamento e WhatsApp | React · Vite · CSS |
 | [🏔️ serra-aurora-hotel](https://github.com/AdryannSilvaa/serra-aurora-hotel) ([site](https://adryannsilvaa.github.io/serra-aurora-hotel/)) | Hotel boutique: suítes com filtros e simulador de reserva com regras de fim de semana | React · Vite · CSS |
+| [🔥 brasa-e-pao-hamburgueria](https://github.com/AdryannSilvaa/brasa-e-pao-hamburgueria) ([site](https://adryannsilvaa.github.io/brasa-e-pao-hamburgueria/)) | Hamburgueria: cardápio com adicionais, sacola, cupons, taxa por bairro e pedido pelo WhatsApp | React · Vite · CSS |
 | [📅 agenda-servicos-fullstack](https://github.com/AdryannSilvaa/agenda-servicos-fullstack) | Agendamento online com horários livres, cancelamento pelo cliente e painel com login | ASP.NET Core 8 · EF Core · SQLite · JWT · JS |
 | [📦 estoque-api](https://github.com/AdryannSilvaa/estoque-api) | API REST de estoque: entradas, saídas, kardex, custo médio e relatório de reposição | ASP.NET Core 8 · EF Core · PostgreSQL · Docker |
 | [🗂️ kanban-web](https://github.com/AdryannSilvaa/kanban-web) ([demo](https://adryannsilvaa.github.io/kanban-web/)) | Quadro Kanban com arrastar e soltar, filtros e persistência local | HTML · CSS · JavaScript |
